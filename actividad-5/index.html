@@ -15,7 +15,55 @@
     </header>
 
     <main class="contenedor">
+        
+        <section class="seccion">
+            <h2>1. Botones</h2>
+            <p>Componentes para realizar diferentes acciones.</p>
 
+            <button class="btn btn-primario">Registrar rescate</button>
+            <button class="btn btn-secundario">Cancelar</button>
+            <button class="btn btn-peligro">Eliminar</button>
+        </section>
+
+        <section class="seccion">
+            <h2>2. Formularios</h2>
+            <p>Campos para ingresar información de los animales.</p>
+
+            <form>
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre del animal</label>
+                    <input type="text" id="nombre"
+                           placeholder="Ejemplo: Max">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="tipo">Tipo de animal</label>
+                    <select id="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option>Perro</option>
+                        <option>Gato</option>
+                        <option>Fauna silvestre</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>3. Tarjetas de animales</h2>
+            <p>Presentación de información de cada animal rescatado.</p>
+
+            <article class="tarjeta">
+                <h3>Max</h3>
+                <p><strong>Tipo:</strong> Perro</p>
+                <p><strong>Edad:</strong> 2 años aproximadamente</p>
+                <p><strong>Estado:</strong> En recuperación</p>
+                <span class="badge badge-exito">Rescate registrado</span>
+            </article>
+        </section>
+
+        
+
+       
         
 </body>
 </html>
