@@ -232,3 +232,203 @@ body {
         margin: 10px 0;
     }
 }
+
+
+/* 13. Navegación con Flexbox */
+.navegacion {
+    background-color: #1d5c49;
+    padding: 12px 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    display: block;
+}
+
+.menu a:hover {
+    background-color: var(--color-primario);
+    border-radius: 5px;
+}
+
+/* 14. Distribución de tarjetas con Grid */
+.resumen-grid,
+.estados-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.resumen-grid .tarjeta,
+.estados-grid .tarjeta {
+    max-width: none;
+}
+
+/* 15. Accesos rápidos */
+.accesos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.accesos .btn {
+    text-decoration: none;
+    text-align: center;
+}
+
+/* 16. Formulario */
+.formulario fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    padding: 20px;
+}
+
+.formulario legend {
+    color: var(--color-primario);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.formulario textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 7px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.formulario textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(40, 122, 97, 0.2);
+}
+
+.opciones-prioridad {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.opciones-prioridad label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.acciones-formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* 17. Tabla de rescates */
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-rescates {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabla-rescates th,
+.tabla-rescates td {
+    border: 1px solid var(--color-borde);
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-rescates th {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+.tabla-rescates tbody tr:nth-child(even) {
+    background-color: var(--color-fondo);
+}
+
+/* 18. Adaptación para tabletas y celulares */
+@media (max-width: 767px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 5px;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .menu li,
+    .menu a {
+        width: 100%;
+    }
+
+    .resumen-grid,
+    .estados-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .accesos {
+        flex-direction: column;
+    }
+
+    .accesos .btn {
+        width: 100%;
+        margin: 0;
+    }
+
+    .acciones-formulario {
+        flex-direction: column;
+    }
+
+    .acciones-formulario .btn {
+        width: 100%;
+        margin: 0;
+    }
+
+    .formulario fieldset {
+        padding: 12px;
+    }
+
+    .seccion {
+        padding: 18px;
+    }
+
+    .contenedor {
+        width: calc(100% - 24px);
+    }
+}
+
+/* 19. Ajustes para pantallas muy pequeñas */
+@media (max-width: 400px) {
+
+    .encabezado {
+        padding: 22px 12px;
+    }
+
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
+    .opciones-prioridad {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

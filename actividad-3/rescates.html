@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -11,84 +10,119 @@
 </head>
 <body>
 
-    <header>
+    <!-- Encabezado principal -->
+    <header class="encabezado">
         <h1>Sistema de Control de Rescate Animal</h1>
         <p>Consulta de incidentes registrados.</p>
     </header>
-               
-    <nav aria-label="Menú principal">
-        <ul>
+
+    <!-- Menú de navegación -->
+    <nav class="navegacion" aria-label="Menú principal">
+        <ul class="menu">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar incidente</a></li>
             <li><a href="rescates.html">Ver rescates</a></li>
         </ul>
     </nav>
 
-    <main>
-        <section>
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <!-- Listado de rescates -->
+        <section class="seccion">
             <h2>Listado de Rescates</h2>
             <p>Los siguientes registros son ejemplos académicos.</p>
 
-            <table>
-                <caption>Registro de incidentes del sistema</caption>
+            <div class="tabla-contenedor">
+                <table class="tabla-rescates">
+                    <caption>Registro de incidentes del sistema</caption>
 
-                <thead>
-                    <tr>
-                        <th scope="col">N.º</th>
-                        <th scope="col">Título</th>
-                        <th scope="col">Categoría</th>
-                        <th scope="col">Especie</th>
-                        <th scope="col">Prioridad</th>
-                        <th scope="col">Descripción</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
+                    <thead>
+                        <tr>
+                            <th scope="col">N.º</th>
+                            <th scope="col">Título</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Especie</th>
+                            <th scope="col">Prioridad</th>
+                            <th scope="col">Descripción</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
 
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Perro herido</td>
-                        <td>Emergencia médica</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>Animal encontrado con una lesión.</td>
-                        <td>Pendiente</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Perro herido</td>
+                            <td>Emergencia médica</td>
+                            <td>Perro</td>
+                            <td>
+                                <span class="badge badge-alta">Alta</span>
+                            </td>
+                            <td>Animal encontrado con una lesión.</td>
+                            <td>
+                                <span class="badge badge-alta">Pendiente</span>
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <td>2</td>
-                        <td>Gato abandonado</td>
-                        <td>Mascota extraviada</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>Gato encontrado en la calle.</td>
-                        <td>Atendido</td>
-                    </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Gato abandonado</td>
+                            <td>Mascota extraviada</td>
+                            <td>Gato</td>
+                            <td>
+                                <span class="badge badge-media">Media</span>
+                            </td>
+                            <td>Gato encontrado en la calle.</td>
+                            <td>
+                                <span class="badge badge-exito">Atendido</span>
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <td>3</td>
-                        <td>Animal en peligro</td>
-                        <td>Maltrato</td>
-                        <td>Otros</td>
-                        <td>Alta</td>
-                        <td>Animal necesita atención inmediata.</td>
-                        <td>Atendido</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <td>3</td>
+                            <td>Animal en peligro</td>
+                            <td>Maltrato</td>
+                            <td>Otros</td>
+                            <td>
+                                <span class="badge badge-alta">Alta</span>
+                            </td>
+                            <td>Animal necesita atención inmediata.</td>
+                            <td>
+                                <span class="badge badge-exito">Atendido</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
+        <!-- Estados de los rescates -->
+        <section class="seccion">
             <h2>Estados de los rescates</h2>
 
-            <ul>
-                <li>Pendiente: incidente registrado que necesita atención.</li>
-                <li>En proceso: incidente que está siendo atendido.</li>
-                <li>Atendido: incidente que ya recibió atención.</li>
-            </ul>
+            <div class="estados-grid">
+                <article class="tarjeta">
+                    <h3>Pendiente</h3>
+                    <p>Incidente registrado que necesita atención.</p>
+                    <span class="badge badge-alta">Pendiente</span>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>En proceso</h3>
+                    <p>Incidente que está siendo atendido.</p>
+                    <span class="badge badge-media">En proceso</span>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Atendido</h3>
+                    <p>Incidente que ya recibió atención.</p>
+                    <span class="badge badge-exito">Atendido</span>
+                </article>
+            </div>
         </section>
 
-        <section>
+        <!-- Pasos para gestionar un rescate -->
+        <section class="seccion">
             <h2>Pasos para gestionar un rescate</h2>
 
             <ol>
@@ -98,13 +132,15 @@
                 <li>Actualizar el estado del incidente.</li>
             </ol>
         </section>
+
     </main>
 
-    <footer>
+    <!-- Pie de página -->
+    <footer class="pie">
         <p>Proyecto académico - Sistema de Control de Rescate Animal.</p>
         <p>Autor: Jose Valentin Cusme Salazar</p>
         <p><a href="index.html">Volver al inicio</a></p>
     </footer>
 
 </body>
-</html
+</html>
