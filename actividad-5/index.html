@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System - Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Design System</h1>
+        <p>Sistema de Control de Rescate y Adopción Animal</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h2>1. Botones</h2>
+            <p>Componentes para realizar diferentes acciones.</p>
+
+            <button class="btn btn-primario">Registrar rescate</button>
+            <button class="btn btn-secundario">Cancelar</button>
+            <button class="btn btn-peligro">Eliminar</button>
+        </section>
+
+        <section class="seccion">
+            <h2>2. Formularios</h2>
+            <p>Campos para ingresar información de los animales.</p>
+
+            <form>
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre del animal</label>
+                    <input type="text" id="nombre"
+                           placeholder="Ejemplo: Max">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="tipo">Tipo de animal</label>
+                    <select id="tipo">
+                        <option value="">Seleccione una opción</option>
+                        <option>Perro</option>
+                        <option>Gato</option>
+                        <option>Fauna silvestre</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>3. Tarjetas de animales</h2>
+            <p>Presentación de información de cada animal rescatado.</p>
+
+            <article class="tarjeta">
+                <h3>Max</h3>
+                <p><strong>Tipo:</strong> Perro</p>
+                <p><strong>Edad:</strong> 2 años aproximadamente</p>
+                <p><strong>Estado:</strong> En recuperación</p>
+                <span class="badge badge-exito">Rescate registrado</span>
+            </article>
+        </section>
+
+        <section class="seccion">
+            <h2>4. Alertas y etiquetas</h2>
+            <p>Identificación del nivel de urgencia de los casos.</p>
+
+            <span class="badge badge-alta">Urgencia alta</span>
+            <span class="badge badge-media">Urgencia media</span>
+            <span class="badge badge-baja">Urgencia baja</span>
+        </section>
+
+        <section class="seccion">
+            <h2>5. Mensajes de estado</h2>
+
+            <div class="alerta alerta-exito">
+                El registro del rescate se realizó correctamente.
+            </div>
+
+            <div class="alerta alerta-error">
+                No se pudo completar el registro.
+            </div>
+
+            <div class="alerta alerta-advertencia">
+                Se necesita revisar la información del animal.
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Sistema de Control de Rescate y Adopción Animal</p>
+        <p>Biblioteca de componentes UI - Actividad 5</p>
+    </footer>
+
+</body>
+</html>
